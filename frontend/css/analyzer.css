@@ -1,0 +1,373 @@
+
+/* =========================================
+   REVIEWLENS — ANALYZER PAGE
+========================================= */
+
+.analyzer-intro {
+    margin: 30px 0;
+    max-width: 760px;
+}
+
+.section-label {
+    display: inline-block;
+    color: #315DAB;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.analyzer-intro h2 {
+    font-size: 28px;
+    color: #182338;
+    margin-bottom: 12px;
+}
+
+.analyzer-intro p {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Main workspace */
+
+.analyzer-workspace {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 24px;
+    align-items: stretch;
+}
+
+.analyzer-input-card,
+.analyzer-result-card {
+    background: #FFFFFF;
+    border: 1px solid #E8EDF4;
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.03);
+}
+
+.card-heading,
+.result-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.card-heading h3,
+.result-heading h3 {
+    font-size: 16px;
+    color: #182338;
+    margin-bottom: 6px;
+}
+
+.card-heading p {
+    font-size: 12px;
+    color: #94A3B8;
+}
+
+.input-badge {
+    background: #EFF6FF;
+    color: #315DAB;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Form */
+
+#analyzer-form label {
+    display: block;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+#review-text {
+    width: 100%;
+    min-height: 210px;
+    resize: vertical;
+    padding: 16px;
+    border: 1px solid #DCE3ED;
+    border-radius: 9px;
+    outline: none;
+    color: #182338;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.7;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#review-text:focus {
+    border-color: #315DAB;
+    box-shadow: 0 0 0 3px rgba(49, 93, 171, 0.1);
+}
+
+#review-text::placeholder {
+    color: #A0AABB;
+}
+
+.input-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0 20px;
+}
+
+#character-count {
+    color: #94A3B8;
+    font-size: 11px;
+}
+
+#clear-button {
+    background: transparent;
+    border: none;
+    color: #64748B;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+#clear-button:hover {
+    color: #DC3545;
+}
+
+#analyze-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #315DAB;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#analyze-button:hover {
+    background: #244B91;
+}
+
+#analyze-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* Result panel */
+
+.result-heading {
+    align-items: center;
+}
+
+.result-status {
+    background: #F1F5F9;
+    color: #64748B;
+    padding: 6px 9px;
+    border-radius: 6px;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+#result-placeholder {
+    min-height: 270px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.result-placeholder-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #EFF6FF;
+    color: #315DAB;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+#result-placeholder h4 {
+    color: #334155;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+#result-placeholder p {
+    max-width: 250px;
+    color: #94A3B8;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+#result-content {
+    min-height: 270px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#result-content:not([hidden]) {
+    display: flex;
+}
+
+#sentiment-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+#result-content.positive #sentiment-icon {
+    background: #DCFCE7;
+    color: #16A34A;
+}
+
+#result-content.negative #sentiment-icon {
+    background: #FEE2E2;
+    color: #DC2626;
+}
+
+#sentiment-label {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+#result-content.positive #sentiment-label {
+    color: #16A34A;
+}
+
+#result-content.negative #sentiment-label {
+    color: #DC2626;
+}
+
+#sentiment-description {
+    color: #64748B;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.result-details {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 14px;
+    border-top: 1px solid #E8EDF4;
+    color: #64748B;
+    font-size: 12px;
+}
+
+.result-details strong {
+    color: #182338;
+}
+
+#error-message {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    background: #FEF2F2;
+    color: #B91C1C;
+    font-size: 12px;
+}
+
+/* Model information */
+
+.model-information {
+    margin-top: 28px;
+    padding: 24px;
+    background: #FFFFFF;
+    border: 1px solid #E8EDF4;
+    border-radius: 14px;
+}
+
+.model-information h3 {
+    font-size: 15px;
+    color: #182338;
+    margin-bottom: 20px;
+}
+
+.model-info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.model-info-grid div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.model-info-grid span {
+    color: #94A3B8;
+    font-size: 11px;
+}
+
+.model-info-grid strong {
+    color: #334155;
+    font-size: 13px;
+}
+
+.model-disclaimer {
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px solid #E8EDF4;
+    color: #94A3B8;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* Footer */
+
+.page-footer {
+    margin-top: 35px;
+    padding: 20px 0;
+    border-top: 1px solid #E8EDF4;
+    color: #94A3B8;
+    font-size: 11px;
+}
+
+/* Responsive design */
+
+@media (max-width: 1000px) {
+    .analyzer-workspace {
+        grid-template-columns: 1fr;
+    }
+
+    .model-info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .analyzer-intro h2 {
+        font-size: 22px;
+    }
+
+    .analyzer-input-card,
+    .analyzer-result-card {
+        padding: 18px;
+    }
+
+    .model-info-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .card-heading {
+        flex-direction: column;
+    }
+}

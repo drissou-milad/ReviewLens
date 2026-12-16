@@ -1,0 +1,10 @@
+{
+    "model": "TF-IDF + Linear SVM + Sigmoid Calibration",
+    "evaluation_samples": 56000,
+    "number_of_bins": 10,
+    "brier_score": 0.03395866121741389,
+    "log_loss": 0.11988570593586535,
+    "expected_calibration_error": 0.002785339537563874,
+    "mean_predicted_probability": 0.5001037164607244,
+    "observed_positive_frequency": 0.5
+}

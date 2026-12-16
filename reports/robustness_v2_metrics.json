@@ -1,0 +1,94 @@
+{
+    "benchmark": "ReviewLens Robustness Benchmark V2",
+    "model": "TF-IDF + Linear SVM + Sigmoid Calibration",
+    "total_cases": 60,
+    "labeled_cases": 42,
+    "ambiguous_cases": 18,
+    "overall_metrics": {
+        "accuracy": 0.8095,
+        "precision": 0.6316,
+        "recall": 0.9231,
+        "f1_score": 0.75
+    },
+    "category_results": [
+        {
+            "category": "ambiguous",
+            "total_cases": 10,
+            "labeled_cases": 0,
+            "ambiguous_cases": 10,
+            "mean_confidence": 0.9491,
+            "accuracy": null,
+            "precision": null,
+            "recall": null,
+            "f1_score": null
+        },
+        {
+            "category": "complex",
+            "total_cases": 10,
+            "labeled_cases": 9,
+            "ambiguous_cases": 1,
+            "mean_confidence": 0.8776,
+            "accuracy": 0.7778,
+            "precision": 0.6667,
+            "recall": 0.6667,
+            "f1_score": 0.6667
+        },
+        {
+            "category": "mixed",
+            "total_cases": 10,
+            "labeled_cases": 7,
+            "ambiguous_cases": 3,
+            "mean_confidence": 0.9311,
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0
+        },
+        {
+            "category": "negation",
+            "total_cases": 10,
+            "labeled_cases": 6,
+            "ambiguous_cases": 4,
+            "mean_confidence": 0.9297,
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0
+        },
+        {
+            "category": "sarcasm",
+            "total_cases": 10,
+            "labeled_cases": 10,
+            "ambiguous_cases": 0,
+            "mean_confidence": 0.8026,
+            "accuracy": 0.4,
+            "precision": 0.1429,
+            "recall": 1.0,
+            "f1_score": 0.25
+        },
+        {
+            "category": "short",
+            "total_cases": 10,
+            "labeled_cases": 10,
+            "ambiguous_cases": 0,
+            "mean_confidence": 0.9982,
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0
+        }
+    ],
+    "ambiguous_analysis": {
+        "count": 18,
+        "predicted_negative": 17,
+        "predicted_positive": 1,
+        "mean_confidence": 0.931
+    },
+    "limitations": [
+        "Small manually curated diagnostic benchmark.",
+        "Not a statistically representative sample of real-world reviews.",
+        "Ambiguous examples are excluded from standard classification metrics.",
+        "Results are exploratory and must not be interpreted as general performance.",
+        "The benchmark must not be used for model training or tuning."
+    ]
+}

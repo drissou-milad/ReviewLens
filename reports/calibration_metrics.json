@@ -1,0 +1,14 @@
+{
+    "model": "TF-IDF + Linear SVM + Sigmoid Calibration",
+    "training_samples": 448000,
+    "calibration_samples": 56000,
+    "evaluation_samples": 56000,
+    "accuracy": 0.9554285714285714,
+    "f1_score": 0.9554381204027709,
+    "brier_score": 0.03395866121741389,
+    "log_loss": 0.11988570593586535,
+    "mean_predicted_probability": 0.5001037164607244,
+    "training_time_seconds": 1248.05,
+    "calibration_method": "sigmoid",
+    "random_state": 42
+}

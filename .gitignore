@@ -1,0 +1,76 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Raw datasets
+dataset/raw/
+data/raw/
+
+# Temporary and backup files
+backup/
+*.bak
+*.tmp
+*.log
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Local modernization tooling
+.github/modernize/
+
+# Local environment snapshot
+requirements-full.txt
+
+# Ruff cache
+.ruff_cache/
+
+# Python cache (nested directories)
+**/__pycache__/
+# Yelp-derived error analysis (contains source review text)
+reports/error_analysis.csv
+
+# Superseded robustness benchmark V1
+reports/robustness_predictions.csv
+reports/robustness_metrics.json

@@ -1,0 +1,7 @@
+﻿-r requirements.txt
+
+# Dataset download
+datasets==5.2.0
+
+# Research, evaluation and visualization
+matplotlib==3.11.2

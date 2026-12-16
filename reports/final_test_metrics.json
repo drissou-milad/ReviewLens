@@ -1,0 +1,10 @@
+{
+    "model": "TF-IDF + Linear SVM",
+    "training_samples": 560000,
+    "test_samples": 38000,
+    "accuracy": 0.9573947368421053,
+    "precision": 0.9570819965286909,
+    "recall": 0.9577368421052631,
+    "f1_score": 0.9574093073422251,
+    "training_time_seconds": 1279.82
+}

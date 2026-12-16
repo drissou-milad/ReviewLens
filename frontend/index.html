@@ -1,0 +1,518 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ReviewLens - AI-powered customer review sentiment analysis">
+    <title>ReviewLens | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">R</div>
+            <span>ReviewLens</span>
+        </div>
+
+        <div class="nav-section">
+            <p class="nav-label">WORKSPACE</p>
+
+            <a href="index.html" class="nav-link active">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="analyzer.html" class="nav-link">
+                <span>⌕</span> Review Analyzer
+            </a>
+
+            <a href="history.html" class="nav-link">
+                <span>◷</span> History
+            </a>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="model-status">
+                <span class="status-dot"></span>
+                <div>
+                    <strong>AI Model Online</strong>
+                    <small>Linear SVM · TF-IDF</small>
+                </div>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">RL</div>
+                <div>
+                    <strong>ReviewLens</strong>
+                    <small>Workspace</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="breadcrumb">Workspace / Dashboard</p>
+                <h1>Dashboard</h1>
+            </div>
+
+            <div class="topbar-actions">
+                <span class="system-status">
+                    <span class="status-dot"></span>
+                    System operational
+                </span>
+
+                <a href="analyzer.html" class="primary-button">
+                    + Analyze Review
+                </a>
+            </div>
+        </header>
+
+        <section class="welcome-section">
+            <div>
+                <h2>Welcome to ReviewLens 👋</h2>
+                <p>Understand customer feedback with AI-powered sentiment analysis.</p>
+            </div>
+            <span class="demo-badge">DEMO DATA</span>
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+            <article class="stat-card">
+                <div class="stat-header">
+                    <span>Total Reviews</span>
+                    <span class="stat-icon blue">▤</span>
+                </div>
+                <h2 id="total-reviews">1,284</h2>
+                <p>Sample dashboard data</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-header">
+                    <span>Positive Reviews</span>
+                    <span class="stat-icon green">↗</span>
+                </div>
+                <h2 id="positive-reviews">929</h2>
+                <p>72.3% of sample reviews</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-header">
+                    <span>Negative Reviews</span>
+                    <span class="stat-icon red">↘</span>
+                </div>
+                <h2 id="negative-reviews">355</h2>
+                <p>27.7% of sample reviews</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-header">
+                    <span>Model Accuracy</span>
+                    <span class="stat-icon purple">◎</span>
+                </div>
+                <h2>95.74%</h2>
+                <p>Official test dataset</p>
+            </article>
+
+        </section>
+
+        <!-- CHARTS -->
+        <section class="charts-grid">
+
+            <article class="panel sentiment-panel">
+                <div class="panel-header">
+                    <div>
+                        <h3>Sentiment Distribution</h3>
+                        <p>Distribution of sample customer reviews</p>
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="sentimentChart"></canvas>
+                </div>
+            </article>
+
+            <article class="panel model-panel">
+                <div class="panel-header">
+                    <div>
+                        <h3>Model Performance</h3>
+                        <p>Official test evaluation</p>
+                    </div>
+                </div>
+
+                <div class="performance-list">
+
+                    <div class="performance-item">
+                        <div>
+                            <span>Accuracy</span>
+                            <strong>95.74%</strong>
+                        </div>
+                        <div class="progress-bar">
+                            <div style="width:95.74%"></div>
+                        </div>
+                    </div>
+
+                    <div class="performance-item">
+                        <div>
+                            <span>Precision</span>
+                            <strong>95.71%</strong>
+                        </div>
+                        <div class="progress-bar">
+                            <div style="width:95.71%"></div>
+                        </div>
+                    </div>
+
+                    <div class="performance-item">
+                        <div>
+                            <span>Recall</span>
+                            <strong>95.77%</strong>
+                        </div>
+                        <div class="progress-bar">
+                            <div style="width:95.77%"></div>
+                        </div>
+                    </div>
+
+                    <div class="performance-item">
+                        <div>
+                            <span>F1-score</span>
+                            <strong>95.74%</strong>
+                        </div>
+                        <div class="progress-bar">
+                            <div style="width:95.74%"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </article>
+
+        </section>
+
+        <!-- RECENT ACTIVITY -->
+        <section class="panel activity-panel">
+
+            <div class="panel-header">
+                <div>
+                    <h3>Recent Activity</h3>
+                    <p>Example review predictions</p>
+                </div>
+
+                <a href="history.html" class="view-all">View history →</a>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>REVIEW</th>
+                            <th>SENTIMENT</th>
+                            <th>SOURCE</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>The food was absolutely delicious!</td>
+                            <td><span class="sentiment positive">Positive</span></td>
+                            <td>Demo</td>
+                        </tr>
+
+                        <tr>
+                            <td>Terrible service and cold food.</td>
+                            <td><span class="sentiment negative">Negative</span></td>
+                            <td>Demo</td>
+                        </tr>
+
+                        <tr>
+                            <td>Excellent experience. Highly recommended!</td>
+                            <td><span class="sentiment positive">Positive</span></td>
+                            <td>Demo</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>© 2026 ReviewLens · AI-powered Sentiment Analysis</p>
+            <p>TF-IDF + Linear SVM</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ReviewLens - AI-powered customer review sentiment analysis">
+    <title>ReviewLens | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">R</div>
+            <span>ReviewLens</span>
+        </div>
+
+        <div class="nav-section">
+            <p class="nav-label">WORKSPACE</p>
+
+            <a href="index.html" class="nav-link active">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="analyzer.html" class="nav-link">
+                <span>⌕</span> Review Analyzer
+            </a>
+
+            <a href="history.html" class="nav-link">
+                <span>◷</span> History
+            </a>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="model-status">
+                <span class="status-dot"></span>
+                <div>
+                    <strong>AI Model Online</strong>
+                    <small>Linear SVM · TF-IDF</small>
+                </div>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">RL</div>
+                <div>
+                    <strong>ReviewLens</strong>
+                    <small>Workspace</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="breadcrumb">Workspace / Dashboard</p>
+                <h1>Dashboard</h1>
+            </div>
+
+            <div class="topbar-actions">
+                <span class="system-status">
+                    <span class="status-dot"></span>
+                    System operational
+                </span>
+
+                <a href="analyzer.html" class="primary-button">
+                    + Analyze Review
+                </a>
+            </div>
+        </header>
+
+        <section class="welcome-section">
+            <div>
+                <h2>Welcome to ReviewLens 👋</h2>
+                <p>Understand customer feedback with AI-powered sentiment analysis.</p>
+            </div>
+            <span class="demo-badge">DEMO DATA</span>
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+            <article class="stat-card">
+                <div class="stat-header">
+                    <span>Total Reviews</span>
+                    <span class="stat-icon blue">▤</span>
+                </div>
+                <h2 id="total-reviews">1,284</h2>
+                <p>Sample dashboard data</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-header">
+                    <span>Positive Reviews</span>
+                    <span class="stat-icon green">↗</span>
+                </div>
+                <h2 id="positive-reviews">929</h2>
+                <p>72.3% of sample reviews</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-header">
+                    <span>Negative Reviews</span>
+                    <span class="stat-icon red">↘</span>
+                </div>
+                <h2 id="negative-reviews">355</h2>
+                <p>27.7% of sample reviews</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-header">
+                    <span>Model Accuracy</span>
+                    <span class="stat-icon purple">◎</span>
+                </div>
+                <h2>95.74%</h2>
+                <p>Official test dataset</p>
+            </article>
+
+        </section>
+
+        <!-- CHARTS -->
+        <section class="charts-grid">
+
+            <article class="panel sentiment-panel">
+                <div class="panel-header">
+                    <div>
+                        <h3>Sentiment Distribution</h3>
+                        <p>Distribution of sample customer reviews</p>
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="sentimentChart"></canvas>
+                </div>
+            </article>
+
+            <article class="panel model-panel">
+                <div class="panel-header">
+                    <div>
+                        <h3>Model Performance</h3>
+                        <p>Official test evaluation</p>
+                    </div>
+                </div>
+
+                <div class="performance-list">
+
+                    <div class="performance-item">
+                        <div>
+                            <span>Accuracy</span>
+                            <strong>95.74%</strong>
+                        </div>
+                        <div class="progress-bar">
+                            <div style="width:95.74%"></div>
+                        </div>
+                    </div>
+
+                    <div class="performance-item">
+                        <div>
+                            <span>Precision</span>
+                            <strong>95.71%</strong>
+                        </div>
+                        <div class="progress-bar">
+                            <div style="width:95.71%"></div>
+                        </div>
+                    </div>
+
+                    <div class="performance-item">
+                        <div>
+                            <span>Recall</span>
+                            <strong>95.77%</strong>
+                        </div>
+                        <div class="progress-bar">
+                            <div style="width:95.77%"></div>
+                        </div>
+                    </div>
+
+                    <div class="performance-item">
+                        <div>
+                            <span>F1-score</span>
+                            <strong>95.74%</strong>
+                        </div>
+                        <div class="progress-bar">
+                            <div style="width:95.74%"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </article>
+
+        </section>
+
+        <!-- RECENT ACTIVITY -->
+        <section class="panel activity-panel">
+
+            <div class="panel-header">
+                <div>
+                    <h3>Recent Activity</h3>
+                    <p>Example review predictions</p>
+                </div>
+
+                <a href="history.html" class="view-all">View history →</a>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>REVIEW</th>
+                            <th>SENTIMENT</th>
+                            <th>SOURCE</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>The food was absolutely delicious!</td>
+                            <td><span class="sentiment positive">Positive</span></td>
+                            <td>Demo</td>
+                        </tr>
+
+                        <tr>
+                            <td>Terrible service and cold food.</td>
+                            <td><span class="sentiment negative">Negative</span></td>
+                            <td>Demo</td>
+                        </tr>
+
+                        <tr>
+                            <td>Excellent experience. Highly recommended!</td>
+                            <td><span class="sentiment positive">Positive</span></td>
+                            <td>Demo</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>© 2026 ReviewLens · AI-powered Sentiment Analysis</p>
+            <p>TF-IDF + Linear SVM</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

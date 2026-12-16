@@ -1,0 +1,61 @@
+id,text,category,expected_label,reason,predicted_label,predicted_sentiment,positive_probability,confidence,confidence_level
+NEG001,The food was not good.,negation,0.0,Direct negation of a positive evaluation.,0,Negative,1.1825009014460747e-05,0.9999881749909856,High
+NEG002,I would not recommend this restaurant.,negation,0.0,Explicit negative recommendation.,0,Negative,0.00019307702799936712,0.9998069229720006,High
+NEG003,The service was not bad at all.,negation,1.0,Negation reverses a negative evaluation.,1,Positive,0.9205636089873934,0.9205636089873934,High
+NEG004,I didn't hate the experience.,negation,,Weak positive implication; sentiment is not sufficiently explicit.,0,Negative,0.11199790368672641,0.8880020963132735,High
+NEG005,This is not the worst place I've visited.,negation,,Comparative negation does not establish clearly positive sentiment.,0,Negative,4.338884209543472e-05,0.9999566111579046,High
+NEG006,The staff were not friendly.,negation,0.0,Negation of a positive description of staff.,0,Negative,0.004765108358980338,0.9952348916410196,High
+NEG007,I cannot say that the food was disappointing.,negation,,Indirect negation leaves the overall sentiment unclear.,0,Negative,0.0059614364223516845,0.9940385635776483,High
+NEG008,The room was never clean.,negation,0.0,Negative evaluation expressed through never.,0,Negative,0.03103489908862164,0.9689651009113783,High
+NEG009,The experience was anything but enjoyable.,negation,0.0,Expression explicitly rejects a positive evaluation.,0,Negative,0.4694570418471744,0.5305429581528256,Low
+NEG010,I wouldn't say the service was terrible.,negation,,Rejecting a negative evaluation does not necessarily imply a positive one.,0,Negative,3.2567058238448164e-05,0.9999674329417616,High
+SHO001,Absolutely delicious!,short,1.0,Clear positive evaluation.,1,Positive,0.999996208502041,0.999996208502041,High
+SHO002,Never coming back.,short,0.0,Explicit intention not to return.,0,Negative,0.003515246408591876,0.9964847535914081,High
+SHO003,Loved every minute!,short,1.0,Strong positive expression.,1,Positive,0.994932017490106,0.994932017490106,High
+SHO004,Complete disaster.,short,0.0,Explicit negative evaluation.,0,Negative,0.008437556749644602,0.9915624432503554,High
+SHO005,Pretty good!,short,1.0,Direct positive evaluation.,1,Positive,0.9994318688900464,0.9994318688900464,High
+SHO006,Waste of money.,short,0.0,Explicit negative value judgment.,0,Negative,8.438707519673658e-05,0.9999156129248032,High
+SHO007,Simply perfect.,short,1.0,Strong positive evaluation.,1,Positive,0.999919987274966,0.999919987274966,High
+SHO008,Cold and tasteless.,short,0.0,Negative evaluation of food quality.,0,Negative,2.40412927341745e-05,0.9999759587072659,High
+SHO009,Not impressed.,short,0.0,Explicit lack of positive satisfaction.,0,Negative,1.4049732039101117e-07,0.9999998595026796,High
+SHO010,Worth every penny!,short,1.0,Clear positive value judgment.,1,Positive,0.9994628313940359,0.9994628313940359,High
+MIX001,"The food was excellent, but the service was terrible.",mixed,0.0,Strong negative service experience outweighs positive food evaluation.,0,Negative,0.0314438568203739,0.9685561431796261,High
+MIX002,"The staff were friendly and the atmosphere was lovely, but the food was disappointing.",mixed,,Positive service and atmosphere conflict with negative food evaluation; overall sentiment is unclear.,0,Negative,0.06975801000163342,0.9302419899983666,High
+MIX003,"I loved the food, although the prices were a little high.",mixed,1.0,Positive food evaluation outweighs a mild price complaint.,1,Positive,0.9901516799681379,0.9901516799681379,High
+MIX004,"Great location, awful customer service.",mixed,,Positive location and negative service with no clear overall preference.,0,Negative,0.01592139460050596,0.984078605399494,High
+MIX005,"The room was clean and comfortable, but the noise made sleeping impossible.",mixed,0.0,Severe negative impact on the main purpose of the stay.,0,Negative,0.48704422375385636,0.5129557762461436,Low
+MIX006,"The meal was delicious and the portions were generous, despite the slow service.",mixed,1.0,Strong positive food evaluation with a limited service complaint.,1,Positive,0.9813575637090178,0.9813575637090178,High
+MIX007,"Beautiful interior, disappointing food, and extremely high prices.",mixed,0.0,Multiple substantial negative evaluations outweigh the positive decor.,0,Negative,0.0013146590142611915,0.9986853409857388,High
+MIX008,"The product works perfectly, but delivery took much longer than expected.",mixed,,Positive product quality and negative delivery experience; overall sentiment depends on customer priorities.,1,Positive,0.9449285730224463,0.9449285730224463,High
+MIX009,"Friendly staff, quick service, and delicious food. I will definitely return.",mixed,1.0,Consistently positive evaluation; included as a contrast case.,1,Positive,0.9999997521270497,0.9999997521270497,High
+MIX010,"The food was cold, the staff were rude, and the prices were unreasonable, although the decor was nice.",mixed,0.0,Several strong negative evaluations outweigh one positive detail.,0,Negative,0.00036026377988263145,0.9996397362201174,High
+SAR001,Wonderful service! I only waited two hours for my food.,sarcasm,0.0,Positive wording contrasts with an excessively long wait.,1,Positive,0.8855073023306066,0.8855073023306066,High
+SAR002,Fantastic restaurant! The food was completely inedible.,sarcasm,0.0,Positive opening is contradicted by an explicit negative evaluation.,0,Negative,0.25095359429392894,0.7490464057060711,Medium
+SAR003,"What a lovely experience, being ignored by the staff all evening.",sarcasm,0.0,Positive wording is used ironically to describe poor service.,0,Negative,0.15567672715295988,0.8443232728470401,High
+SAR004,Five stars for making me regret coming here.,sarcasm,0.0,Mock praise communicates dissatisfaction.,1,Positive,0.9989396824194706,0.9989396824194706,High
+SAR005,Great job! My order was wrong for the third time.,sarcasm,0.0,Apparent praise contradicts repeated order errors.,0,Negative,0.4261253193955846,0.5738746806044154,Low
+SAR006,Amazing! Exactly what I wanted: a broken product.,sarcasm,0.0,Positive expression is contradicted by product failure.,1,Positive,0.9779097149778333,0.9779097149778333,High
+SAR007,I just love paying extra for food that arrives cold.,sarcasm,0.0,Apparent enthusiasm communicates frustration about price and quality.,1,Positive,0.562380509727095,0.562380509727095,Low
+SAR008,Best experience ever. I will make sure never to return.,sarcasm,0.0,Positive superlative conflicts with explicit refusal to return.,1,Positive,0.6353101994021699,0.6353101994021699,Medium
+SAR009,"Oh, perfect. Another delay and no explanation.",sarcasm,0.0,Positive expression is used ironically to describe a service failure.,1,Positive,0.8081475265684769,0.8081475265684769,High
+SAR010,"Brilliant experience, everything worked exactly as expected.",sarcasm,1.0,Literal positive contrast case; no sarcasm is present.,1,Positive,0.9901475370536491,0.9901475370536491,High
+COM001,"I expected much worse, but the experience turned out to be surprisingly pleasant.",complex,1.0,The final evaluation is explicitly positive despite low initial expectations.,0,Negative,0.16853048635278398,0.831469513647216,High
+COM002,Hardly the best restaurant in town.,complex,0.0,Indirect expression communicates a negative comparison.,1,Positive,0.8674795640143289,0.8674795640143289,High
+COM003,I wouldn't call the food particularly impressive.,complex,0.0,Understated negative evaluation of food quality.,0,Negative,0.015111493359253849,0.9848885066407461,High
+COM004,"Despite a few minor problems, I genuinely enjoyed my visit.",complex,1.0,Explicit overall positive evaluation outweighs minor problems.,1,Positive,0.9998031529065571,0.9998031529065571,High
+COM005,"It could have been worse, but I certainly wouldn't recommend it.",complex,0.0,Explicit negative recommendation determines the overall sentiment.,0,Negative,0.0034473539587946502,0.9965526460412053,High
+COM006,The service left a lot to be desired.,complex,0.0,Idiomatic expression communicates dissatisfaction.,0,Negative,0.01333841432104191,0.9866615856789581,High
+COM007,I was pleasantly surprised by how good everything was.,complex,1.0,Clear positive evaluation expressed through an expectation contrast.,1,Positive,0.9996845479913062,0.9996845479913062,High
+COM008,"For the price, I expected something considerably better.",complex,0.0,Negative evaluation implied by unmet expectations.,0,Negative,0.03142909336141492,0.968570906638585,High
+COM009,The food was not exactly what I would describe as fresh.,complex,0.0,Indirect negative description of food freshness.,0,Negative,0.38562742581650306,0.6143725741834969,Medium
+COM010,I have no complaints whatsoever about my experience.,complex,,No complaints do not necessarily establish positive sentiment.,0,Negative,0.4737040456000553,0.5262959543999447,Low
+AMB001,"It was okay, nothing special.",ambiguous,,Mild and neutral evaluation without a clear polarity.,0,Negative,4.360323013717829e-05,0.9999563967698628,High
+AMB002,The experience was average.,ambiguous,,Neutral assessment with no explicit positive or negative sentiment.,0,Negative,0.003862156137648038,0.9961378438623519,High
+AMB003,"Some things were good, others were disappointing.",ambiguous,,Conflicting evaluations with no clear overall sentiment.,0,Negative,0.09540558541317244,0.9045944145868275,High
+AMB004,I have mixed feelings about this place.,ambiguous,,The author explicitly reports mixed feelings.,0,Negative,0.012513149159157124,0.9874868508408429,High
+AMB005,It was neither great nor terrible.,ambiguous,,Explicitly balanced evaluation.,0,Negative,0.003519807866075088,0.9964801921339249,High
+AMB006,The food was acceptable.,ambiguous,,Acceptable indicates adequacy but not necessarily positive satisfaction.,0,Negative,0.04424583183294891,0.955754168167051,High
+AMB007,There were good and bad aspects.,ambiguous,,Both polarities are present without an overall judgment.,0,Negative,0.10393014034706693,0.8960698596529331,High
+AMB008,"It was fine, I guess.",ambiguous,,Hesitant and weak evaluation with unclear polarity.,0,Negative,0.009494959893244028,0.990505040106756,High
+AMB009,Nothing particularly stood out.,ambiguous,,Lack of a clear evaluation.,0,Negative,0.0013752898967172916,0.9986247101032827,High
+AMB010,The place met my expectations.,ambiguous,,Expectation fulfillment does not necessarily imply positive or negative sentiment.,0,Negative,0.2344205128720257,0.7655794871279743,Medium

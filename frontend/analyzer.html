@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Analyzer | ReviewLens</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/analyzer.css">
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <div class="brand-icon">R</div>
+                <span>ReviewLens</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="index.html" class="nav-link">
+                    Dashboard
+                </a>
+
+                <a href="analyzer.html" class="nav-link active">
+                    Review Analyzer
+                </a>
+
+                <a href="history.html" class="nav-link">
+                    History
+                </a>
+            </nav>
+
+            <div class="sidebar-status">
+                <span class="status-dot"></span>
+                <div>
+                    <strong>AI Model</strong>
+                    <small>Linear SVM · TF-IDF</small>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1>Review Analyzer</h1>
+                    <p>Analyze customer feedback using artificial intelligence.</p>
+                </div>
+
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    System Operational
+                </div>
+            </header>
+
+
+            <!-- Analyzer Introduction -->
+            <section class="analyzer-intro">
+                <span class="section-label">SENTIMENT ANALYSIS</span>
+
+                <h2>Understand what your customers think.</h2>
+
+                <p>
+                    Enter a customer review below. ReviewLens will analyze
+                    the text and classify its sentiment as positive or negative.
+                </p>
+            </section>
+
+
+            <!-- Analyzer Workspace -->
+            <section class="analyzer-workspace">
+
+                <div class="analyzer-input-card">
+
+                    <div class="card-heading">
+                        <div>
+                            <h3>Enter a customer review</h3>
+                            <p>Write or paste the review you want to analyze.</p>
+                        </div>
+
+                        <span class="input-badge">ENGLISH</span>
+                    </div>
+
+                    <form id="analyzer-form">
+
+                        <label for="review-text">Review text</label>
+
+                        <textarea
+                            id="review-text"
+                            name="review"
+                            placeholder="Example: The food was delicious, the staff were friendly, and I had a wonderful experience..."
+                            maxlength="10000"
+                            required
+                        ></textarea>
+
+                        <div class="input-footer">
+                            <span id="character-count">0 / 10000 characters</span>
+
+                            <button type="button" id="clear-button">
+                                Clear text
+                            </button>
+                        </div>
+
+                        <button type="submit" id="analyze-button">
+                            Analyze Sentiment
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <!-- Result Card -->
+                <div class="analyzer-result-card">
+
+                    <div class="result-heading">
+                        <h3>Analysis Result</h3>
+                        <span class="result-status">Waiting for input</span>
+                    </div>
+
+                    <div id="result-placeholder">
+                        <div class="result-placeholder-icon">✦</div>
+
+                        <h4>Your result will appear here</h4>
+
+                        <p>
+                            Submit a customer review to see its predicted sentiment.
+                        </p>
+                    </div>
+
+                    <div id="result-content" hidden>
+
+                        <div id="sentiment-icon"></div>
+
+                        <h2 id="sentiment-label">Positive</h2>
+
+                        <p id="sentiment-description"></p>
+
+                        <div class="result-details">
+                            <span>Predicted label</span>
+                            <strong id="predicted-label">1</strong>
+                        </div>
+
+                    </div>
+
+                    <div id="error-message" hidden></div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Model Information -->
+            <section class="model-information">
+
+                <h3>About this analysis</h3>
+
+                <div class="model-info-grid">
+
+                    <div>
+                        <span>Model</span>
+                        <strong>Linear SVM</strong>
+                    </div>
+
+                    <div>
+                        <span>Feature Extraction</span>
+                        <strong>TF-IDF</strong>
+                    </div>
+
+                    <div>
+                        <span>Test Accuracy</span>
+                        <strong>95.74%</strong>
+                    </div>
+
+                    <div>
+                        <span>Classification</span>
+                        <strong>Binary Sentiment</strong>
+                    </div>
+
+                </div>
+
+                <p class="model-disclaimer">
+                    ReviewLens provides an automated prediction, not a definitive
+                    interpretation of customer opinion. The current model was
+                    trained and evaluated on the Yelp Review Polarity dataset.
+                </p>
+
+            </section>
+
+
+            <footer class="page-footer">
+                <p>© 2026 ReviewLens · AI-powered Review Analysis</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="js/analyzer.js"></script>
+
+</body>
+</html>
